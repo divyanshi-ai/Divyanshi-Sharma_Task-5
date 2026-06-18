@@ -1,0 +1,97 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+html body{
+    width:100vw;
+    height:100vh;
+    overflow:hidden;
+}
+
+a{
+    text-decoration : none;
+    color: rgb(77, 73, 73);
+    
+}
+a:hover{
+    color:rgb(45, 145, 178);
+  
+}
+
+.logo{
+
+    color: #0d000b;   
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size:large;  
+display: inline-block; 
+text-align: left;
+width: 23%;
+
+}
+
+.links{
+    display: inline-block;
+    text-align:center;
+    width:50%;
+}
+.links a{
+    margin:0px 10px; 
+}
+.username{
+  text-align:right;
+  width:23%;
+  float:right;
+}
+.username span{
+    background-color: rgba(186, 247, 255, 0.492);
+    padding:10px 20px;
+    border-radius: 7px;
+color:rgb(0, 8, 255);
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.navigationbar{
+    width:100%;
+    padding:3vh 5vw; 
+   position:sticky;
+}
+h1{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1 span{
+    color: rgba(0, 166, 255, 0.823);
+}
+button{
+   border-radius:10px;
+   padding:15px 30px;
+   color:white;
+   background-color: rgba(55, 165, 244, 0.944);
+  border-color:rgba(55, 165, 244, 0.944);
+  border-style:hidden; 
+}
+
+
+.image{
+   float:right;
+  padding: 2vh 15vw 0 0;
+}
+
+.image img {
+    width: 30vw;
+    height: auto;
+}
+
+.about{
+    font-size:larger;
+    padding:  10vh 0 0 8vw;
+    
+}
+.about h1{
+    line-height:10vh;
+}
+.about p{
+    color:rgba(0, 0, 0, 0.46);
+}
+.about >h1{
+    color: rgba(0, 0, 0, 0.727);
+}
